@@ -19,7 +19,7 @@
     "@vitalets/google-translate-api": "^9.2.1"
   },
   "devDependencies": {
-    "@yandu/types": "^0.0.1",
+    "@yandu/types": "*",
     "typescript": "^5.6.0"
   },
   "publishConfig": {

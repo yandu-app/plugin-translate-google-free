@@ -1,5 +1,5 @@
 {
-  "name": "yandu-plugin-translate-google-free",
+  "name": "@yandu/plugin-translate-google-free",
   "version": "1.0.0",
   "description": "Yandu plugin: Google Translate (free API)",
   "type": "module",

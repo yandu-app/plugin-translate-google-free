@@ -1,11 +1,11 @@
-# yandu-plugin-translate-google-free
+# @yandu/plugin-translate-google-free
 
 Yandu plugin for Google Translate (free API).
 
 ## Install
 
 ```bash
-npm install yandu-plugin-translate-google-free
+npm install @yandu/plugin-translate-google-free
 ```
 
 Yandu auto-discovers this plugin at startup.

@@ -34,7 +34,7 @@ class GoogleTranslateAdapter implements TranslationAdapter {
 }
 
 export default {
-  name: 'yandu-plugin-translate-google-free',
+  name: '@yandu/plugin-translate-google-free',
   version: '1.0.0',
   register(system) {
     const adapter = new GoogleTranslateAdapter();
